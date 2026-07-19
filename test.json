@@ -1,0 +1,20 @@
+{
+  "id": 10425,
+  "isActive": true,
+  "username": "johndoe",
+  "email": "john.doe@example.com",
+  "profile": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "age": 32,
+    "phoneNumber": null
+  },
+  "roles": [ "user", "administrator" ],
+  "preferences": {
+    "theme": "dark",
+    "notifications": {
+      "email": true,
+      "sms": false
+    }
+  }
+}
